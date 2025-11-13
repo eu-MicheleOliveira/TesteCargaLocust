@@ -1,0 +1,25 @@
+# Dependências para Testes de Carga com Locust
+# Material Acadêmico
+
+# Locust - Framework principal para testes de carga
+locust==2.20.0
+
+# Requests - Biblioteca HTTP (já vem com Locust, mas explícita para referência)
+requests==2.31.0
+
+# Dependências opcionais mas úteis:
+
+# Para gerar relatórios em HTML
+# (Locust já gera, mas esta lib pode ser útil para relatórios customizados)
+jinja2==3.1.3
+
+# Para trabalhar com dados JSON
+# (já vem com Python, mas incluído para clareza)
+
+# Para análise de dados dos resultados (opcional)
+# pandas==2.1.4
+# matplotlib==3.8.2
+
+# Nota: Descomente as linhas acima se quiser fazer análises 
+# mais avançadas dos resultados dos testes
+

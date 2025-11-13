@@ -1,0 +1,29 @@
+# Ambiente Virtual Python
+venv/
+env/
+ENV/
+.venv
+
+# Arquivos Python compilados
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Resultados do Locust
+*.csv
+locust.log
+relatorio.html
+resultados/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema
+.DS_Store
+Thumbs.db
+
